@@ -2,11 +2,39 @@
 
 
 
+!\[Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+
+!\[API](https://img.shields.io/badge/API-Groq-orange)
+
+!\[Tools](https://img.shields.io/badge/Tools-3-brightgreen)
+
+!\[Framework](https://img.shields.io/badge/Framework-None-8A2BE2)
+
+!\[Last commit](https://img.shields.io/github/last-commit/smalikazainab/notes-agent)
+
+
+
 A study assistant built from scratch in Python, without any agent framework. It uses an LLM (via the Groq API) that decides on its own which tool to call: listing notes, reading a note, or doing a calculation.
 
 
 
-\## How it works
+\## What's Included
+
+
+
+\- ✅ \*\*Tool Calling\*\* - The LLM decides which tool to run and when
+
+\- ✅ \*\*Agent Loop\*\* - Repeats until the answer is ready, with a step limit
+
+\- ✅ \*\*Conversation Memory\*\* - The agent remembers earlier messages in a session
+
+\- ✅ \*\*Safe Tools\*\* - Path checks and a math parser built on `ast`
+
+\- ✅ \*\*No Framework\*\* - Only the `openai` Python package, pointed at Groq
+
+
+
+\## How It Works
 
 
 
@@ -40,7 +68,7 @@ The LLM cannot open files by itself. The agent loop works like this:
 
 
 
-\## Safety choices
+\## Safety Choices
 
 
 
@@ -102,7 +130,7 @@ Agent: The area of a rectangle is length x width, so 12 x 8 = 96.
 
 
 
-\## What I learned
+\## What I Learned
 
 
 
@@ -113,4 +141,14 @@ Agent: The area of a rectangle is length x width, so 12 x 8 = 96.
 \- Why tools need limits (path checks, safe math, step limits)
 
 \- Why agents must be tested on questions whose answer is not in the data
+
+
+
+\## Next Steps
+
+
+
+\- Add a quiz-maker tool that turns notes into practice questions
+
+\- Add a tool to save new notes
 
